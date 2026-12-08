@@ -1,0 +1,16 @@
+{
+  "rf_ohm": 2000,
+  "lsb_uV": 62.5,
+  "tanda_arus": -1,
+  "tanda_potensial": 1,
+  "offset_arus_uA": 0.0,
+  "folder_data": "data",
+  "bawaan": {
+    "e1_V": -1.0,
+    "e2_V": 1.0,
+    "laju_Vs": 0.2,
+    "siklus": 1,
+    "diam_s": 1.0,
+    "hz": 100
+  }
+}
